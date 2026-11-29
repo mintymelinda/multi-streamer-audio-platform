@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@nestjs/common": "12.5.0",
-    "@nestjs/core": "12.6.0",
+    "@nestjs/core": "12.6.3",
     "@nestjs/platform-fastify": "12.6.0",
     "@platform/contracts": "workspace:*",
     "reflect-metadata": "0.2.2",
