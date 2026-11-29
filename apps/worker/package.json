@@ -11,7 +11,7 @@
     "@nestjs/common": "12.5.0",
     "@nestjs/core": "12.6.0",
     "@platform/contracts": "workspace:*",
-    "bullmq": "6.7.0",
+    "bullmq": "6.7.10",
     "ioredis": "6.0.0",
     "pg": "8.23.1",
     "reflect-metadata": "0.2.2",
